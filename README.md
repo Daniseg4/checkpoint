@@ -1,103 +1,31 @@
+<p align="center">
+  <a href="https://ko-fi.com/daniseg">
+    <img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi" height="48">
+  </a>
+</p>
+
+<p align="center">
+  <em>Checkpoint is 100% free and always will be. If it ever saved your 80-hour playthrough, you can buy me a coffee ☕ (or two — this gets coded at night).</em>
+</p>
+
 <h1 align="center">Checkpoint</h1>
 
-<p align="center"><strong>Nunca vuelvas a perder una partida.</strong></p>
+<p align="center"><strong>Never lose a save again.</strong></p>
 
 <p align="center">
-Checkpoint encuentra los juegos de tu PC y copia sus guardados solo, mientras juegas, a la carpeta de la nube que tú elijas.
-</p>
-
-<p align="center">
-  <a href="https://github.com/Daniseg4/checkpoint/releases/latest"><strong>⬇️ Descargar para Windows</strong></a>
-  &nbsp;·&nbsp; Gratis &nbsp;·&nbsp; Sin cuentas &nbsp;·&nbsp; Sin telemetría
-  &nbsp;·&nbsp; <a href="#english">English below</a>
-</p>
-
-<p align="center">
-  <img src="screenshots/01-biblioteca.png" alt="Biblioteca de Checkpoint con las portadas de los juegos" width="900">
-</p>
-
----
-
-## Por qué Checkpoint
-
-- 🎮 **Encuentra tus juegos sin que hagas nada.** Steam, Epic, GOG, Xbox, ports de PC, emuladores y juegos sin tienda. Busca dónde guarda cada uno; si un juego es desconocido, aprende la carpeta mientras juegas y, si duda, te pregunta una sola vez.
-- 💾 **Copia tus partidas mientras juegas.** Cada vez que el juego guarda, Checkpoint hace una copia en un .zip verificado, también con el juego abierto. Si nada ha cambiado, no crea una copia nueva.
-- ☁️ **En tu nube, no en la nuestra.** Las copias van a la carpeta que elijas, por ejemplo la de OneDrive, Google Drive o Dropbox, y el cliente de ese servicio las sincroniza. Checkpoint no tiene servidores propios ni guarda nada fuera de tu PC y de esa carpeta.
-- ⏪ **Vuelve atrás en un clic.** Guarda varias versiones de cada juego (5 por defecto, hasta 50), puedes fijar las importantes y restaurar cualquiera. Antes de restaurar siempre copia lo que hay, así que también puedes deshacerlo.
-- 🔁 **Reinstalas y tu partida vuelve.** Si reinstalas un juego, o cambias de PC, Checkpoint lo nota y recupera la partida más reciente (pregunta antes, o lo hace solo si así lo eliges).
-- 🖼️ **Una Biblioteca bonita.** Todos tus juegos con portada, buscador, filtros por plataforma, favoritos y un botón para jugar.
-- ⏱️ **Tu tiempo de juego, en todas partes.** Las horas de Steam, y el tiempo que mide Checkpoint en ports, emuladores y juegos sin tienda, que viaja con tus copias por la carpeta de la nube a tu otro PC.
-- 🏆 **Logros.** Listas oficiales de Steam y de Xbox, y RetroAchievements para tus juegos de emulador, con aviso cuando desbloqueas uno. Las claves de cada servicio son tuyas y opcionales.
-- 📺 **Modo TV.** Una interfaz de consola para el sofá: se maneja con el mando, se abre desde Apollo y Artemis, el botón Xbox abre una barra con tu partida (volver al juego, copia ahora, logros, volumen, cerrar el juego) y puedes apagar, reiniciar o suspender el PC desde la tele. Si quieres, baja la resolución del PC mientras juegas y la devuelve al terminar.
-- 🌍 **En español y en inglés.**
-- 🪶 **Ligero.** En la bandeja del sistema usa de media un 0,006 % de CPU y unos 19 MB de RAM (medido durante 60 s con la ventana cerrada). La ventana se destruye al cerrarla, para no gastar memoria.
-- 🔒 **Privado.** Sin cuentas, sin anuncios y sin telemetría. Tus claves se guardan cifradas en tu PC y solo viajan al servicio que las emitió. Todas las conexiones a internet son opcionales y se pueden desactivar. Detalles en la [política de privacidad](PRIVACIDAD.md).
-
-## Capturas
-
-| | |
-|---|---|
-| ![Ficha de un juego con sus versiones y logros](screenshots/02-ficha-logros.png) | ![Pestaña de logros](screenshots/03-logros.png) |
-| **Ficha de juego:** versiones, restaurar y logros | **Logros:** recientes, los más raros y el progreso de cada juego |
-| ![Ajustes](screenshots/04-ajustes.png) | ![Modo TV: biblioteca](screenshots/05-tv-biblioteca.png) |
-| **Ajustes:** carpeta de copias, versiones y restauración | **Modo TV:** tu biblioteca en la tele |
-| ![Modo TV: ficha de un juego](screenshots/06-tv-ficha.png) | ![Modo TV: barra del botón Xbox](screenshots/07-tv-boton-xbox.png) |
-| **Modo TV:** ficha con logros y copias | **Botón Xbox:** la barra de tu partida |
-| ![Modo TV: ajustar bordes](screenshots/08-tv-ajustar-bordes.png) | |
-| **Ajustar bordes** para que nada se corte en la tele | |
-
-*Capturas hechas con datos de ejemplo.*
-
-## Descarga
-
-1. Descarga `Checkpoint_x.y.z_x64-setup.exe` de la [última versión](https://github.com/Daniseg4/checkpoint/releases/latest).
-2. Ábrelo. Se instala solo para tu usuario, sin permisos de administrador.
-3. Las actualizaciones llegan solas: Checkpoint te avisa y solo instala cuando pulsas "Instalar y reiniciar". Están firmadas, y Checkpoint comprueba la firma antes de instalar.
-
-> ⚠️ **Aviso de Windows SmartScreen.** El instalador todavía no está firmado con un certificado de código, así que Windows puede decir que "protegió tu PC". Pulsa **Más información → Ejecutar de todas formas**. Descarga Checkpoint solo desde esta página.
-
-**Requisitos:** Windows 10 u 11 de 64 bits (x64).
-
-## Preguntas frecuentes
-
-**¿Es gratis?**
-Sí, del todo. Sin anuncios, sin versión de pago y sin cuentas.
-
-**¿Sube mis partidas a algún sitio?**
-No. Solo las copia a la carpeta que tú elijas. Si esa carpeta es la de OneDrive, Google Drive o Dropbox, quien las sube es el cliente de ese servicio, como con cualquier otro archivo tuyo.
-
-**¿Puede darme problemas con los antitrampas?**
-Checkpoint nunca toca los archivos ni los procesos de los juegos: solo lee sus carpetas de guardado y mira qué programas están abiertos con funciones documentadas de Windows. No inyecta código, no lee la memoria de otros procesos y no modifica ejecutables. Solo escribe en la carpeta de guardado de un juego cuando tú restauras una copia (o cuando la restauración automática lo hace al reinstalar).
-
-**¿Y si un juego no aparece?**
-Puedes añadirlo a mano en un clic desde la Biblioteca. Si Checkpoint no sabe dónde guarda, aprende la carpeta la primera vez que juegas.
-
-**¿Dónde pido ayuda o aviso de un fallo?**
-En las [Issues](https://github.com/Daniseg4/checkpoint/issues) de este repositorio.
-
-## Donaciones
-
-Checkpoint es 100 % gratis y lo seguirá siendo. Si alguna vez te ha salvado una partida de 80 horas, puedes invitarme a un café ☕ (o a dos, que esto se programa de noche).
-
-<!-- KO-FI: enlace pendiente -->
-
-## Créditos y licencia
-
-Checkpoint usa datos y recursos de [PCGamingWiki](https://www.pcgamingwiki.com/) y [Ludusavi](https://github.com/mtkennerly/ludusavi-manifest), Steam, [RetroAchievements](https://retroachievements.org), los sonidos de [Kenney](https://kenney.nl), [titledb](https://github.com/blawar/titledb) y [libretro-thumbnails](https://github.com/libretro-thumbnails/libretro-thumbnails). Las licencias de todo el software y los datos de terceros están en [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
-
-Checkpoint es gratuito (freeware): consulta la [licencia de uso](LICENSE.md). Steam, Xbox, Nintendo y el resto de nombres de tiendas, plataformas y juegos son marcas de sus propietarios; Checkpoint no está afiliado a ellos.
-
----
-
-<a id="english"></a>
-
-# Checkpoint (English)
-
-**Never lose a save again.**
-
 Checkpoint finds the games on your PC and backs up their saves by itself, while you play, to the cloud folder you choose.
+</p>
 
-**[⬇️ Download for Windows](https://github.com/Daniseg4/checkpoint/releases/latest)** · Free · No account · No telemetry
+<p align="center">
+  <a href="https://github.com/Daniseg4/checkpoint/releases/latest"><strong>⬇️ Download for Windows</strong></a>
+  &nbsp;·&nbsp; Free &nbsp;·&nbsp; No account &nbsp;·&nbsp; No telemetry &nbsp;·&nbsp; ~4.5 MB
+</p>
+
+<p align="center">
+  <img src="screenshots/01-biblioteca.png" alt="Checkpoint Library with game covers" width="900">
+</p>
+
+---
 
 ## Why Checkpoint
 
@@ -111,12 +39,39 @@ Checkpoint finds the games on your PC and backs up their saves by itself, while 
 - 🏆 **Achievements.** Official Steam and Xbox lists, and RetroAchievements for your emulated games, with a notification when you unlock one. The keys for each service are yours and optional.
 - 📺 **TV mode.** A console-style interface for the couch: gamepad controls, launches from Apollo and Artemis, the Xbox button opens a bar for your current game (back to game, back up now, achievements, volume, close game), and you can shut down, restart or sleep the PC from the TV. Optionally it lowers the PC resolution while you play and restores it afterwards.
 - 🌍 **In Spanish and English.**
-- 🪶 **Lightweight.** In the system tray it averages 0.006 % CPU and about 19 MB of RAM (measured over 60 s with the window closed). The window is destroyed when you close it, so it uses no memory.
-- 🔒 **Private.** No account, no ads, no telemetry. Your keys are stored encrypted on your PC and only go to the service that issued them. Every internet connection is optional and can be turned off. Details in the [privacy policy](PRIVACIDAD.md) (Spanish).
+- 🔒 **Private.** No account, no ads, no telemetry. Your keys are stored encrypted on your PC and only go to the service that issued them. Every internet connection is optional and can be turned off. Details in the [privacy policy](PRIVACY.md).
+
+## ⚡ Built to stay out of your way
+
+A backup tool should be invisible. Checkpoint is a native Rust core with a lightweight Tauri UI, and the installer is only ~4.5 MB.
+
+| Situation | CPU | RAM |
+|---|---|---|
+| Idle in the system tray | ≈ 0.006 % | ≈ 19 MB |
+| Window open on a game page with achievements | ≈ 0.014 % | ≈ 37 MB |
+| After closing the window | ≈ 0.005 % | ≈ 10 MB |
+| TV mode while you play (window minimized) | ≈ 0.04 % | — |
+
+- 🪟 **The window is destroyed, not hidden.** Close it and its memory goes back to your system.
+- 📡 **Zero network while you play.** Every download (covers, databases, achievements, updates) waits until the game closes.
+- 😴 **Backups pause by themselves** when nothing changed, so there is no pointless work and no duplicate copies.
+
+*Figures measured on a typical gaming PC over 60 s.*
 
 ## Screenshots
 
-See the [screenshots above](#capturas) (Spanish interface, sample data).
+| | |
+|---|---|
+| ![Game page with its versions and achievements](screenshots/02-ficha-logros.png) | ![Achievements tab](screenshots/03-logros.png) |
+| **Game page:** versions, restore and achievements | **Achievements:** recent, rarest and progress for each game |
+| ![Settings](screenshots/04-ajustes.png) | ![TV mode: library](screenshots/05-tv-biblioteca.png) |
+| **Settings:** backup folder, versions and restore | **TV mode:** your library on the big screen |
+| ![TV mode: game page](screenshots/06-tv-ficha.png) | ![TV mode: Xbox button bar](screenshots/07-tv-boton-xbox.png) |
+| **TV mode:** page with achievements and backups | **Xbox button:** the bar for your current game |
+| ![TV mode: adjust borders](screenshots/08-tv-ajustar-bordes.png) | |
+| **Adjust borders** so nothing is cut off on the TV | |
+
+*Screenshots use sample data (Spanish interface).*
 
 ## Download
 
@@ -147,7 +102,13 @@ In this repository's [Issues](https://github.com/Daniseg4/checkpoint/issues).
 
 ## Donations
 
-Checkpoint is 100 % free and will stay that way. If it ever saved your 80-hour playthrough, you can buy me a coffee ☕ (or two, this gets coded at night).
+Checkpoint is 100% free and always will be. If it ever saved your 80-hour playthrough, you can buy me a coffee ☕ (or two — this gets coded at night).
+
+<p align="center">
+  <a href="https://ko-fi.com/daniseg">
+    <img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi" height="48">
+  </a>
+</p>
 
 ## Credits and license
 
